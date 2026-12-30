@@ -1,0 +1,21 @@
+{
+  "name": "@project/ai-study-workspace",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "typecheck": "zitejs check"
+  },
+  "dependencies": {
+    "function-plot": "^1.26.1",
+    "katex": "^0.19.4",
+    "mermaid": "^13.0.0",
+    "pdfjs-dist": "^6.5.438",
+    "react-syntax-highlighter": "^16.1.2",
+    "recharts": "^3.11.3",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0"
+  }
+}
